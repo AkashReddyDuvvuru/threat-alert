@@ -1,0 +1,21 @@
+{% extends 'base.html' %}{% block content %}<h1>Alerts</h1>
+<form class="row g-2 mb-3">
+    <div class="col">
+        <input class="form-control" name="q" placeholder="Search logs" value="{{ request.args.get('q','') }}">
+    </div>
+    <div class="col">
+        <input class="form-control" name="severity" placeholder="Severity">
+    </div>
+    <div class="col">
+        <input class="form-control" name="threat_type" placeholder="Threat type">
+    </div>
+    <div class="col">
+        <input class="form-control" name="source_ip" placeholder="Source IP">
+    </div>
+    <div class="col-auto">
+        <button class="btn btn-secondary">Filter</button>
+    </div>
+    <div class="col-auto">
+        <a class="btn btn-outline-success" href="{{ url_for('export_alerts') }}">Export CSV</a>
+    </div>
+</form>{% include '_alerts_table.html' %}{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% block content %}<div class="row justify-content-center">
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body">
+                <h1 class="h4 mb-3">Analyst Login</h1>
+                <form method="post">
+                    <input class="form-control mb-2" name="username" placeholder="Username" required>
+                    <input class="form-control mb-3" name="password" type="password" placeholder="Password" required>
+                    <button class="btn btn-primary w-100">Login</button>
+                </form>
+                <p class="text-muted small mt-3">Default: admin / admin123</p>
+            </div>
+        </div>
+    </div>
+</div>{% endblock %}

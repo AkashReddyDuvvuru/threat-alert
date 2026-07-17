@@ -1,0 +1,33 @@
+timestamp,threat_type,severity,matched_pattern,source_ip,category,log_line
+2026-06-14 10:08:11,Port Scan Tool,Medium,nmap,192.0.2.99,Reconnaissance,2026-06-14 10:08:11 192.0.2.99 nmap port scan dst_port=22
+2026-06-14 10:08:11,Keyword Match,Medium,port scan,192.0.2.99,Reconnaissance,2026-06-14 10:08:11 192.0.2.99 nmap port scan dst_port=22
+2026-06-14 10:08:11,Keyword Match,Medium,nmap,192.0.2.99,Reconnaissance,2026-06-14 10:08:11 192.0.2.99 nmap port scan dst_port=22
+2026-06-14 10:07:44,Encoded Payload,Medium,EncodedCommand,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:07:44,Command Injection,High,powershell,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:07:44,Keyword Match,High,encodedcommand,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:07:44,Keyword Match,High,powershell,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:06:33,Cross-Site Scripting,High,<script,198.51.100.23,Web Attack,2026-06-14 10:06:33 198.51.100.23 GET /comment?text=<script>alert(1)</script> status=200
+2026-06-14 10:05:02,SQL Injection,Critical,UNION SELECT,198.51.100.22,Web Attack,2026-06-14 10:05:02 198.51.100.22 GET /search?q=' UNION SELECT password FROM users-- status=500
+2026-06-14 10:05:02,Keyword Match,Critical,union select,198.51.100.22,Web Attack,2026-06-14 10:05:02 198.51.100.22 GET /search?q=' UNION SELECT password FROM users-- status=500
+2026-06-14 10:04:01,Brute Force,High,5 failed logins/10m,203.0.113.10,Authentication Threat,2026-06-14 10:04:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:04:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:04:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:03:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:03:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:02:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:02:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:01:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:01:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:00:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:00:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:08:11,Port Scan Tool,Medium,nmap,192.0.2.99,Reconnaissance,2026-06-14 10:08:11 192.0.2.99 nmap port scan dst_port=22
+2026-06-14 10:08:11,Keyword Match,Medium,port scan,192.0.2.99,Reconnaissance,2026-06-14 10:08:11 192.0.2.99 nmap port scan dst_port=22
+2026-06-14 10:08:11,Keyword Match,Medium,nmap,192.0.2.99,Reconnaissance,2026-06-14 10:08:11 192.0.2.99 nmap port scan dst_port=22
+2026-06-14 10:07:44,Encoded Payload,Medium,EncodedCommand,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:07:44,Command Injection,High,powershell,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:07:44,Keyword Match,High,encodedcommand,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:07:44,Keyword Match,High,powershell,192.0.2.44,Suspicious Command Execution,2026-06-14 10:07:44 192.0.2.44 command=powershell -EncodedCommand SQBFAFgA
+2026-06-14 10:06:33,Cross-Site Scripting,High,<script,198.51.100.23,Web Attack,2026-06-14 10:06:33 198.51.100.23 GET /comment?text=<script>alert(1)</script> status=200
+2026-06-14 10:05:02,SQL Injection,Critical,UNION SELECT,198.51.100.22,Web Attack,2026-06-14 10:05:02 198.51.100.22 GET /search?q=' UNION SELECT password FROM users-- status=500
+2026-06-14 10:05:02,Keyword Match,Critical,union select,198.51.100.22,Web Attack,2026-06-14 10:05:02 198.51.100.22 GET /search?q=' UNION SELECT password FROM users-- status=500
+2026-06-14 10:04:01,Brute Force,High,5 failed logins/10m,203.0.113.10,Authentication Threat,2026-06-14 10:04:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:04:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:04:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:03:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:03:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:02:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:02:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:01:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:01:01 src=203.0.113.10 user=alice failed login status=401
+2026-06-14 10:00:01,Keyword Match,Low,failed login,203.0.113.10,Authentication Threat,2026-06-14 10:00:01 src=203.0.113.10 user=alice failed login status=401

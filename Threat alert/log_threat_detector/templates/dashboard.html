@@ -1,0 +1,35 @@
+{% extends 'base.html' %}{% block content %}<h1>Security Dashboard</h1>
+<div class="row g-3 mb-4">{% for label,value in {'Logs Processed':stats.logs,'Threats Detected':stats.threats,'Files':stats.files,'Max Risk Score':stats.risk}.items() %}
+    <div class="col-md-3">
+        <div class="card metric">
+            <div class="card-body">
+                <div class="text-muted">{{ label }}</div>
+                <div class="display-6">{{ value }}</div>
+            </div>
+        </div>
+    </div>
+{% endfor %}
+</div>
+<div class="row g-3">
+    <div class="col-md-6">
+        <canvas id="severityChart" data-labels='{{ severity|map(attribute="severity")|list|tojson }}' data-values='{{ severity|map(attribute="count")|list|tojson }}'></canvas>
+    </div>
+    <div class="col-md-6">
+        <canvas id="categoryChart" data-labels='{{ categories|map(attribute="category")|list|tojson }}' data-values='{{ categories|map(attribute="count")|list|tojson }}'></canvas>
+    </div>
+</div>
+<h2 class="h4 mt-4">Top Attacking IPs</h2>
+<table class="table table-sm">
+    <tr>
+        <th>IP</th>
+        <th>Alerts</th>
+    </tr>
+    {% for ip in ips %}
+    <tr>
+        <td>{{ ip.source_ip }}</td>
+        <td>{{ ip.count }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<h2 class="h4 mt-4">Recent Alerts</h2>
+{% include '_alerts_table.html' %}{% endblock %}

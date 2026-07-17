@@ -1,0 +1,9 @@
+body { background: #f6f8fb; }
+.metric { border: 0; box-shadow: 0 0.5rem 1rem rgba(0,0,0,.05); }
+.logline { max-width: 520px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.badge { color: #fff; }
+.severity-critical { background: #7f1d1d; }
+.severity-high { background: #dc2626; }
+.severity-medium { background: #f59e0b; }
+.severity-low { background: #2563eb; }
+.severity-informational { background: #64748b; }

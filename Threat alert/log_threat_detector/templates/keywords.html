@@ -1,0 +1,39 @@
+{% extends 'base.html' %}{% block content %}<h1>Threat Keywords</h1>
+<form method="post" class="row g-2 mb-3">
+    <div class="col">
+        <input class="form-control" name="keyword" placeholder="Keyword" required>
+    </div>
+    <div class="col">
+        <select class="form-select" name="severity">{% for s in ['Informational','Low','Medium','High','Critical'] %}<option>{{ s }}</option>{% endfor %}</select>
+    </div>
+    <div class="col">
+        <input class="form-control" name="category" placeholder="Category" required>
+    </div>
+    <div class="col-auto">
+        <button class="btn btn-primary">Add</button>
+    </div>
+</form>
+<table class="table table-sm">
+    <tr>
+        <th>Keyword</th>
+        <th>Severity</th>
+        <th>Category</th>
+        <th>Actions</th>
+    </tr>
+    {% for k in keywords %}
+    <tr>
+        <form method="post" action="{{ url_for('edit_keyword', keyword_id=k.id) }}">
+            <td><input class="form-control form-control-sm" name="keyword" value="{{ k.keyword }}"></td>
+            <td><input class="form-control form-control-sm" name="severity" value="{{ k.severity }}"></td>
+            <td><input class="form-control form-control-sm" name="category" value="{{ k.category }}"></td>
+            <td>
+                <button class="btn btn-sm btn-outline-primary">Save</button>
+            
+        </form>
+        <form class="d-inline" method="post" action="{{ url_for('delete_keyword', keyword_id=k.id) }}">
+            <button class="btn btn-sm btn-outline-danger">Delete</button>
+        </form></td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
